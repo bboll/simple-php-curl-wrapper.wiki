@@ -14,4 +14,4 @@ $ch->execute();
 No parameters
 
 ### Returns:
-Returns ```TRUE``` on success or ```FALSE``` on failure. If ```CURLOPT_RETURNTRANSFER``` is set, it will return the result on success instead.
+Returns ```TRUE``` on success or ```FALSE``` on failure. If ```CURLOPT_RETURNTRANSFER``` is set, it will return the result on success instead
