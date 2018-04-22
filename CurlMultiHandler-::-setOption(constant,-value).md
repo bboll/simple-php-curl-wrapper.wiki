@@ -13,7 +13,7 @@ $mch->addHandle($ch2);
 $mch->setOption(CURLOPT_USERAGENT, 'EXAMPLE_USERAGENT');
 
 //Changes the URL for one handle: $ch2
-$ch2->setOption(CURLOPT_URL, 'http://github.com');
+$ch2->setOption(CURLOPT_URL, 'https://github.com');
 
 //Changes the URL for both currently added handles: $ch1, $ch2
 $mch->setOption(CURLOPT_URL, 'this_is_not_a_valid_URL');
