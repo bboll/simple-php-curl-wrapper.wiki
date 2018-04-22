@@ -22,6 +22,8 @@ $mch->setOption(CURLOPT_URL, 'this_is_not_a_valid_URL');
 $mch->addHandle($ch3);
 
 $mch->execute();
+
+var_dump($mch->getError());
 ```
 The ```$ch``` and ```$ch2``` handles will both return errors "Couldn't resolve host name" on URL "this_is_not_a_valid_URL". 
 
