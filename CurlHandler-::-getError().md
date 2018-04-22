@@ -13,4 +13,4 @@ echo $ch->getError();
 No parameters
 
 ### Returns:
-A human readable error, more of them are detailed [here](https://curl.haxx.se/libcurl/c/libcurl-errors.html)
+One of the human readable errors detailed [here](https://curl.haxx.se/libcurl/c/libcurl-errors.html)
