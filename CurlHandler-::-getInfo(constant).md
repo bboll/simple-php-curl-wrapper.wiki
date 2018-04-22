@@ -13,4 +13,4 @@ echo $ch->getInfo(CURLINFO_EFFECTIVE_URL);
 **Note:**  many of these options require the handle to have been executed first before retrieving any information and once the handle is closed the information is lost
 
 ### Returns:
-The numerical constant CURLE_OK (0) will be returned if that option is supported. If the option is not supported then one of the numbers corresponding to an error will be returned. Those errors are detailed [here](https://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLEOK)
+The numerical constant CURLE_OK (0) will be returned if that option is supported. If the option is not supported then one of the numbers corresponding to an error will be returned. Those errors are detailed [here](https://curl.haxx.se/libcurl/c/libcurl-errors.html)
