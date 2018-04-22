@@ -9,6 +9,7 @@ $ch1 = new CurlHandler('http://example.com');
 $ch2 = new CurlHandler('http://google.com');
 $ch3 = new CurlHandler('http://google.com');
 
+//Add the first two handles
 $mch->addHandle($ch1);
 $mch->addHandle($ch2);
 
