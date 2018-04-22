@@ -10,7 +10,7 @@ $ch->setOption(CURLOPT_RETURNTRANSFER, true);
 
 $ch->execute();
 ```
-### Parameters:
+### Parameters [0]:
 No parameters
 
 ### Returns:
