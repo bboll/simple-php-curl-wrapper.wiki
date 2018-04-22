@@ -1,7 +1,10 @@
 ### CurlMultiHandler :: setOption(constant, value)
 Some of the behavior to be aware of when setting options on handles is illustrated by this example:
 ```php
+//Construct the multi handler object
 $mch = new CurlMultiHandler();
+
+//Construct various handles to be handled by the multi handler object
 $ch1 = new CurlHandler('http://example.com');
 $ch2 = new CurlHandler('http://google.com');
 $ch3 = new CurlHandler('http://google.com');
