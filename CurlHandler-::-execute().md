@@ -10,6 +10,8 @@ $ch->setOption(CURLOPT_RETURNTRANSFER, true);
 
 $ch->execute();
 ```
+### Parameters:
+No parameters
 
-#### Returns:
+### Returns:
 Returns ```TRUE``` on success or ```FALSE``` on failure. If ```CURLOPT_RETURNTRANSFER``` is set, it will return the result on success instead.
