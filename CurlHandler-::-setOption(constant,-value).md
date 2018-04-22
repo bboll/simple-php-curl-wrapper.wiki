@@ -1,4 +1,4 @@
-### CurlHandler :: setOption
+### CurlHandler :: setOption($option, $value)
 
 ```php
 $ch = new CurlHandler('http://example.com');
