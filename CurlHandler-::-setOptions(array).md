@@ -11,5 +11,8 @@ $ch = new CurlHandler('http://example.com');
 $ch->setOptions($options);
 ```
 
-Some more options can be found [here](https://curl.haxx.se/libcurl/c/curl_easy_setopt.html).
+### Parameters [1]:
+  <sup>[1]</sup> **array:** An array containing constants as keys each representing one of the libcurl options detailed more [here](https://curl.haxx.se/libcurl/c/curl_easy_setopt.html) and their corresponding expected values
 
+### Returns:
+No return value
