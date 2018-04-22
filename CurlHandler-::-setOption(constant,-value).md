@@ -10,4 +10,10 @@ $ch->setOption(CURLOPT_URL, 'http://google.com');
 $ch->setOption(CURLOPT_USERAGENT, 'EXAMPLE_USERAGENT');
 ```
 
-Some more options can be found [here](https://curl.haxx.se/libcurl/c/curl_easy_setopt.html).
+### Parameters [2]:
+  <sup>[1]</sup> **constant:** A constant representing one of the libcurl options detailed more [here](https://curl.haxx.se/libcurl/c/curl_easy_setopt.html)
+
+  <sup>[2]</sup> **value:** The expected value for the corresponding option passed by the first parameter
+
+### Returns:
+  No return value
