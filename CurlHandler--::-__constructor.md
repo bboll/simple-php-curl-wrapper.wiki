@@ -1,4 +1,4 @@
-### CurlHandler - Constructor
+### CurlHandler :: __constructor
 Construct the object by passing a string URL.
 ```php
 $ch = new CurlHandler('http://example.com');
