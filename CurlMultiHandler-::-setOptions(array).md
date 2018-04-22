@@ -33,7 +33,7 @@ The $ch and $ch2 handles will both return errors "Couldn't resolve host name" on
 
 $ch3 should return success (0) on URL "http://google.com".
 
-Note: $ch3 request will not have a user agent, post or return transfer set
+**Note:** $ch3 request will not have a user agent, post or return transfer set
 
 ### Parameters [1]:
   <sup>[1]</sup> **array:** An array containing constants as keys each representing one of the libcurl options detailed more [here](https://curl.haxx.se/libcurl/c/curl_easy_setopt.html) and their corresponding expected values
