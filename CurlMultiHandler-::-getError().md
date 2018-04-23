@@ -13,7 +13,7 @@ $mch->addHandle($ch2);
 
 $mch->execute();
 
-echo $mch->getError();
+var_dump($mch->getError());
 ```
 
 ### Parameters [0]:
