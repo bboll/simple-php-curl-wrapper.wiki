@@ -29,11 +29,11 @@ $mch->execute();
 
 var_dump($mch->getError());
 ```
-The $ch and $ch2 handles will both return errors "Couldn't resolve host name" on URL "this_is_not_a_valid_URL".
+The ```$ch1``` and ```$ch2``` handles will both return errors "Couldn't resolve host name" on URL "this_is_not_a_valid_URL".
 
-$ch3 should return success (0) on URL "http://google.com".
+```$ch3``` should return success (0) on URL "http://google.com".
 
-**Note:** $ch3 request will not have a user agent, post or return transfer set
+**Note:** ```$ch3``` request will not have a user agent, post or return transfer set
 
 ### Parameters [1]:
   <sup>[1]</sup> **array:** An array containing constants as keys each representing one of the libcurl options detailed more [here](https://curl.haxx.se/libcurl/c/curl_easy_setopt.html) and their corresponding expected values
