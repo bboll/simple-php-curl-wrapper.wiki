@@ -6,6 +6,9 @@ $ch = new CurlHandler('http://example.com');
 //Returns the result on success
 $ch->setOption(CURLOPT_RETURNTRANSFER, true);
 
+//Add the handle to the multi handler
+$mch->addHandle($ch);
+
 $mch->execute();
 ```
 ### Parameters [0]:
