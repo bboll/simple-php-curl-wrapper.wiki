@@ -9,7 +9,7 @@ $mch->execute();
 $mch->close();
 ```
 ### Parameters [1]:
-<sup>[1]</sup>**handle:** A CurlHandler object to be added to the multi handler
+<sup>[1]</sup> **handle:** A CurlHandler object to be added to the multi handler
 
 ### Returns:
 No return value
