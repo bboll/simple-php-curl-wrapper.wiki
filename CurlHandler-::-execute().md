@@ -5,7 +5,7 @@ $ch = new CurlHandler('http://example.com');
 //Returns the result on success
 $ch->setOption(CURLOPT_RETURNTRANSFER, true);
 
-$ch->execute();
+echo $ch->execute();
 ```
 ### Parameters [0]:
 No parameters
