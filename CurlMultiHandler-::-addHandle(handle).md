@@ -13,4 +13,4 @@ $mch->close();
 <sup>[1]</sup> **handle:** A CurlHandler object to be added to the multi handler
 
 ### Returns:
-No return value
+The numerical constant CURLM_OK (0) will be returned if successful. A number corresponding to an error will be returned otherwise. Those errors are detailed [here](https://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLMcode)
