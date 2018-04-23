@@ -29,7 +29,7 @@ $mch->execute();
 
 var_dump($mch->getError());
 ```
-The ```$ch``` and ```$ch2``` handles will both return errors "Couldn't resolve host name" on URL "this_is_not_a_valid_URL". 
+The ```$ch1``` and ```$ch2``` handles will both return errors "Couldn't resolve host name" on URL "this_is_not_a_valid_URL". 
 
 ```$ch3``` should return success (0) on URL "http://google.com". 
 
