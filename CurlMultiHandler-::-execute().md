@@ -9,7 +9,7 @@ $ch->setOption(CURLOPT_RETURNTRANSFER, true);
 //Add the handle to the multi handler
 $mch->addHandle($ch);
 
-$mch->execute();
+echo $mch->execute();
 ```
 ### Parameters [0]:
 No parameters
